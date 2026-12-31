@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us - Pet Care</title>
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="nav">
+      <a href="index.html" class="logo"><img src="assets/images/logo.png" alt=""></a>
+      <button type="button" class="nav-toggle">Menu</button>
+      <nav class="nav-links" id="menu">
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Products</a>
+        <a href="faq.html">FAQ</a>
+        <a href="index.html#about">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-icons">
+        <button type="button" class="icon"><img src="./assets/images/bell.svg" alt=""></button>
+        <button type="button" class="icon"><img src="./assets/images/person.svg" alt=""></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <h2>Contact Us</h2>
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="pet">Pet</label>
+        <select id="pet" name="pet" required>
+          <option value="">Choose one</option>
+          <option value="dog">Dog</option>
+          <option value="cat">Cat</option>
+          <option value="other">Other</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+
+      <div class="calendar-box">
+        <h2>Book an Appointment</h2>
+        <iframe
+          class="calendar-frame"
+          src="https://calendar.google.com/calendar/embed?src=en.pk%23holiday%40group.v.calendar.google.com&ctz=Asia%2FKarachi"
+          title="Appointment Calendar"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <h2>Follow Us For more information</h2>
+    <div class="socials">
+      <a href="https://www.facebook.com/sharer/sharer.php?u=https://example.com" target="_blank" rel="noopener" class="social" aria-label="Share on Facebook"><img src="./assets/images/facebook.svg" alt=""></a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://example.com" target="_blank" rel="noopener" class="social" aria-label="Share on LinkedIn"><img src="./assets/images/linkedin.svg" alt=""></a>
+      <a href="https://api.whatsapp.com/send?text=https://example.com" target="_blank" rel="noopener" class="social social-full" aria-label="Share on WhatsApp"><img src="./assets/images/youtube.svg" alt=""></a>
+      <a href="https://twitter.com/intent/tweet?url=https://example.com" target="_blank" rel="noopener" class="social" aria-label="Share on X"><img src="./assets/images/instagram.svg" alt=""></a>
+      <a href="https://pinterest.com/pin/create/button/?url=https://example.com" target="_blank" rel="noopener" class="social social-full" aria-label="Share on Pinterest"><img src="./assets/images/pinterest.svg" alt=""></a>
+    </div>
+    <hr>
+    <p>All Right Reserved by Rumi aktar</p>
+  </footer>
+</body>
+</html>
