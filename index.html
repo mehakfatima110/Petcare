@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pet Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500&family=Kufam:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="nav">
+      <a href="index.html" class="logo"><img src="assets/images/logo.png" alt=""></a>
+      <button type="button" class="nav-toggle">Menu</button>
+      <nav class="nav-links" id="menu">
+        <a href="index.html">Home</a>
+        <a href="#products">Products</a>
+        <a href="faq.html">FAQ</a>
+        <a href="#about">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-icons">
+        <button type="button" class="icon"><img src="./assets/images/bell.svg" alt=""></button>
+        <button type="button" class="icon"><img src="./assets/images/person.svg" alt=""></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="cover" src="./assets/images/hero.png" alt="cover">
+      <div class="hero-content">
+        <h1>Best Practices for Maintaining Your<br> Pet's Coat and Hygiene</h1>
+        <p>This provides essential tips and techniques to ensure<br> your pet's fur and skin stay healthy and clean.</p>
+        <a href="#products" class="btn-hero">Shop Now</a>
+      </div>
+    </section>
+
+    <section class="pets">
+      <h2>Category</h2>
+      <div class="pets-list">
+        <button type="button" class="pet" data-pet="dog">
+          <img src="./assets/images/category-dog.png" width="98" height="98" alt="">
+          <span>Dog</span>
+        </button>
+        <button type="button" class="pet" data-pet="cat">
+          <img src="./assets/images/category-cat.png" width="98" height="98" alt="">
+          <span>Cat</span>
+        </button>
+        <button type="button" class="pet" data-pet="fish">
+          <img src="./assets/images/category-fish.png" width="98" height="98" alt="">
+          <span>Fish</span>
+        </button>
+        <button type="button" class="pet" data-pet="rabbit">
+          <img src="./assets/images/category-rabbit.png" width="98" height="98" alt="">
+          <span>Rabbit</span>
+        </button>
+        <button type="button" class="pet" data-pet="birds">
+          <img src="./assets/images/category-birds.png" width="98" height="98" alt="">
+          <span>Birds</span>
+        </button>
+        <button type="button" class="pet" data-pet="hamsters">
+          <img src="./assets/images/category-hamsters.png" width="98" height="98" alt="">
+          <span>Hamsters</span>
+        </button>
+        <button type="button" class="pet" data-pet="turtles">
+          <img src="./assets/images/category-turtles.png" width="98" height="98" alt="">
+          <span>Turtles</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="second" id="about">
+      <div class="second-text">
+        <h2>About Us</h2>
+          <p>we understand that pets are more than just animals; they are cherished members of your family. Our mission is to provide you with the highest quality products that ensure your pets lead healthy, happy, and fulfilling lives. From nutritious food and cozy beds to engaging toys and essential grooming supplies, we have everything you need to pamper your furry friends.</p>
+          <p>we understand that pets are more than just animals; they are cherished members of your family. Our mission is to provide you with the highest quality products that ensure your pets lead healthy, happy, and fulfilling lives. From nutritious food and cozy beds to engaging toys and essential grooming supplies, we have everything you need to pamper your furry friends.</p>
+          <p>we understand that pets are more than just animals; they are cherished members of your family. we have everything you need to pamper your furry friends.</p>
+      </div>
+      <img class="second-photo" src="./assets/images/about.png" alt="Dog running through a field at sunset">
+    </section>
+
+    <section class="promos" id="promos">
+      <article class="promo promo-rose">
+        <img class="cover" src="./assets/images/promo-left.png" alt="">
+        <div class="promo-content">
+          <h3>Pamper Your Pets Must-Have Items for<br> Happy and Healthy Pets</h3>
+          <a href="#products" class="btn">Shop Now</a>
+        </div>
+      </article>
+      <article class="promo promo-plum">
+        <img class="cover" src="./assets/images/promo-right.png" alt="">
+        <div class="promo-content">
+          <h3>Discover the Best Products for Your<br> Beloved Companions</h3>
+          <a href="#products" class="btn">Shop Now</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="featured" id="products">
+      <div class="featured-head">
+        <h2>Featured Product</h2>
+        <button type="button" id="see-all">See all</button>
+      </div>
+      <p class="featured-empty" id="empty" role="status" hidden></p>
+      <div class="products">
+        <article class="product" data-pet="dog">
+          <img src="./assets/images/dog-1.png" alt="Long-haired German Shepherd">
+          <button type="button" class="product-btn">View Details</button>
+        </article>
+        <article class="product" data-pet="dog">
+          <img src="./assets/images/dog-2.png" alt="Red-brown dog sitting on grass">
+          <button type="button" class="product-btn">View Details</button>
+        </article>
+        <article class="product" data-pet="dog">
+          <img src="./assets/images/dog-3.png" alt="Beagle puppy">
+          <button type="button" class="product-btn">View Details</button>
+        </article>
+        <article class="product" data-pet="dog">
+          <img src="./assets/images/dog-4.png" alt="Fluffy cream puppy">
+          <button type="button" class="product-btn">View Details</button>
+        </article>
+        <article class="product" data-pet="cat">
+          <img src="./assets/images/cat-1.png" alt="Ginger long-haired cat">
+          <button type="button" class="product-btn">View Details</button>
+        </article>
+        <article class="product" data-pet="cat">
+          <img src="./assets/images/cat-2.png" alt="Fluffy cat sitting">
+          <button type="button" class="product-btn">View Details</button>
+        </article>
+        <article class="product" data-pet="cat">
+          <img src="./assets/images/cat-3.png" alt="White Persian cat">
+          <button type="button" class="product-btn">View Details</button>
+        </article>
+        <article class="product" data-pet="cat">
+          <img src="./assets/images/cat-4.png" alt="Silver tabby cat">
+          <button type="button" class="product-btn">View Details</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="second second-reverse">
+      <img class="second-photo" src="assets/images/why.png" alt="Smiling woman holding a small dog">
+      <div class="second-text">
+        <h2>Why Choose Us</h2>
+          <p>we understand that pets are more than just animals; they are cherished members of your family. Our mission is to provide you with the highest quality products that ensure your pets lead healthy, happy, and fulfilling lives. From nutritious food and cozy beds to engaging toys and essential grooming supplies, we have everything you need to pamper your furry friends.</p>
+          <p>we understand that pets are more than just animals; they are cherished members of your family. Our mission is to provide you with the highest quality products that ensure your pets lead healthy, happy, and fulfilling lives. From nutritious food and cozy beds to engaging toys and essential grooming supplies, we have everything you need to pamper your furry friends.</p>
+          <p>we understand that pets are more than just animals; they are cherished members of your family. we have everything you need to pamper your furry friends.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <h2>Follow Us For more information</h2>
+    <div class="socials">
+      <a href="https://www.facebook.com/sharer/sharer.php?u=https://example.com" target="_blank" rel="noopener" class="social" aria-label="Share on Facebook"><img src="./assets/images/facebook.svg" alt=""></a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://example.com" target="_blank" rel="noopener" class="social" aria-label="Share on LinkedIn"><img src="./assets/images/linkedin.svg" alt=""></a>
+      <a href="https://api.whatsapp.com/send?text=https://example.com" target="_blank" rel="noopener" class="social social-full" aria-label="Share on WhatsApp"><img src="./assets/images/youtube.svg" alt=""></a>
+      <a href="https://twitter.com/intent/tweet?url=https://example.com" target="_blank" rel="noopener" class="social" aria-label="Share on X"><img src="./assets/images/instagram.svg" alt=""></a>
+      <a href="https://pinterest.com/pin/create/button/?url=https://example.com" target="_blank" rel="noopener" class="social social-full" aria-label="Share on Pinterest"><img src="./assets/images/pinterest.svg" alt=""></a>
+    </div>
+    <hr>
+    <p>Designed and developed by Fatema Masooma & Mehak fatima</p>
+  </footer>
+
+  <dialog id="details">
+    <img id="details-img" src="" alt="">
+    <form method="dialog"><button class="btn">Close</button></form>
+  </dialog>
+
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
